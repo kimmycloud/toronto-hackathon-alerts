@@ -258,12 +258,11 @@
     ]
   },
   "mcmaster_mcmaster_engineering_competition_mec": {
-    "fingerprint": "2419a7e80bb3781b1ad4f7ae1e01ce3c8e9f58f1d5f1f51533f54e2ff7f24a90",
+    "fingerprint": "29f6deeedcaae6b997a4041d0dfe2595cd81221dc157e342d698bd3590fddcdf",
     "seen_event_ids": [
       "text:mcmaster_mcmaster_engineering_competition_mec:mcmaster's annual engineering competition:"
     ],
     "signals": [
-      "LINK|2026 MEC REGISTRATION FORM|https://forms.gle/er8qTHVe23d9QDPi7",
       "TEXT|McMaster's annual engineering competition"
     ],
     "urls": [
