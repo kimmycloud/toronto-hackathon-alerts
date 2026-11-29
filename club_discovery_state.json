@@ -224,9 +224,13 @@
     ]
   },
   "mcmaster_mac_ai_society": {
-    "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-    "seen_event_ids": [],
-    "signals": [],
+    "fingerprint": "44040d495b753adaae6a56800de4fbd37859e029ba658f34b846400f93bce62d",
+    "seen_event_ids": [
+      "url:https://forms.cloud.microsoft/r/Ab6LXgrU2G"
+    ],
+    "signals": [
+      "LINK|MacAI Hackathon 2027 - Hacker Applications|https://forms.cloud.microsoft/r/Ab6LXgrU2G"
+    ],
     "urls": [
       "https://linktr.ee/macaisociety"
     ]
