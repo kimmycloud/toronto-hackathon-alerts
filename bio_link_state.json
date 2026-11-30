@@ -60,12 +60,12 @@
         "url": "https://drive.google.com/drive/folders/1c1kHTc1qyfbFGmWidSzdupWeE8uW_YOu?usp=sharing"
       },
       "https://mec.super.site/": {
-        "context": "Website Website The McMaster Engineering Competition (MEC) brings together students from across engineering to tackle real-world challenges under pressure, running this year on Sunday November 15th/22nd",
+        "context": "Website Website",
         "label": "Website",
         "url": "https://mec.super.site/"
       },
       "https://mec.super.site/faq": {
-        "context": "FAQ FAQ Registration & Eligibility",
+        "context": "FAQ FAQ",
         "label": "FAQ",
         "url": "https://mec.super.site/faq"
       }
