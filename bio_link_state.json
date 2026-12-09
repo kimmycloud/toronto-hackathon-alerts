@@ -104,7 +104,7 @@
         "url": "https://github.com/1Password/for-open-source"
       },
       "https://luma.com/user/tmu_byte": {
-        "context": "Luma Luma",
+        "context": "Luma Luma Build Your Technical Experience is on Luma. Connect with them and attend their events.",
         "label": "Luma",
         "url": "https://luma.com/user/tmu_byte"
       },
@@ -218,15 +218,40 @@
         "label": "uOttaHack 9 | Mentor Applications",
         "url": "https://forms.gle/i9SJVAQLN51e4uE26"
       },
-      "https://forms.gle/m9TXg2fGNdyDLC3c8": {
-        "context": "uOttaHack x UOGDC uOttaHack x UOGDC",
-        "label": "uOttaHack x UOGDC",
-        "url": "https://forms.gle/m9TXg2fGNdyDLC3c8"
-      },
       "https://forms.gle/vedRXSW4fi9z7DY5A": {
         "context": "uOttaHack 9 | Volunteer Applications uOttaHack 9 | Volunteer Applications Thanks for your interest in participating as a mentor at uOttaHack 9! Our event is: January 15th to 17th 2027 at uOttawa CRX. You can find directions to this building here. If you have any questions about the form, please feel free to email us at hi@uottahack.ca. Thanks, The uOttaHack Team",
         "label": "uOttaHack 9 | Volunteer Applications",
         "url": "https://forms.gle/vedRXSW4fi9z7DY5A"
+      },
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127344/?keyword=127344&mode=location": {
+        "context": "Intern Bachelors Elect Eng Intern Bachelors Elect Eng Join Honeywell as an Electrical Engineering Intern and gain hands-on experience working on real-world projects alongside industry-leading engineers. You'll help design, develop, and test innovative technologies while building valuable technical skills, expanding your professional network, and making a meaningful impact on projects that improve ",
+        "label": "Intern Bachelors Elect Eng",
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127344/?keyword=127344&mode=location"
+      },
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127346/?keyword=127346&mode=location": {
+        "context": "Intern Bachelors Mech Eng Intern Bachelors Mech Eng Join Honeywell Aerospace as a Mechanical Engineering Intern and gain hands-on experience designing, developing, and testing advanced aerospace components. Working alongside experienced engineers and cross-functional teams, you'll contribute to real-world projects, build expertise in CAD design and engineering analysis, and help deliver innovative",
+        "label": "Intern Bachelors Mech Eng",
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127346/?keyword=127346&mode=location"
+      },
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127348/?keyword=127348&mode=location": {
+        "context": "Intern Bachelors Test Eng Intern Bachelors Test Eng Join Honeywell’s Aerospace SATCOM Test Systems team as a Qualification Test Engineer Intern and gain hands-on experience testing cutting-edge satellite communications technology. Working alongside experienced engineers in our Kanata, ON office, you'll help develop and validate test systems, execute environmental and regulatory compliance testing,",
+        "label": "Intern Bachelors Test Eng",
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127348/?keyword=127348&mode=location"
+      },
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127873/?keyword=127873&mode=location": {
+        "context": "Intern Bachelors Systems Eng Intern Bachelors Systems Eng Launch your engineering career with Honeywell Aerospace as a Systems Engineering Intern, where you'll work alongside experienced engineers to integrate and test cutting-edge SATCOM technology used in advanced aerospace communications systems. Gain hands-on experience in software verification, system testing, and regulatory certification whi",
+        "label": "Intern Bachelors Systems Eng",
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127873/?keyword=127873&mode=location"
+      },
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127878/?keyword=127878&mode=location": {
+        "context": "Intern Bachelors AI Intern Bachelors AI As an Intern Bachelors AI here at Honeywell, you will gain hands-on experience in designing and developing AI algorithms, models, and systems. Work alongside experienced AI engineers on real-world projects shaping AI technology.You will report directly to our [Title] and you’ll work out of our [City, State] location on a [Hybrid, On-site, Remote] work schedu",
+        "label": "Intern Bachelors AI",
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127878/?keyword=127878&mode=location"
+      },
+      "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127880/?keyword=127880&mode=location": {
+        "context": "Intern Bachelors Embedded Eng Intern Bachelors Embedded Eng Kickstart your engineering career with Honeywell Aerospace as an Embedded Engineer Intern, where you'll gain hands-on experience developing and testing software for advanced SATCOM technologies while working alongside experienced aerospace engineers. If you're passionate about C/C++, Linux, and solving real-world technical challenges, thi",
+        "label": "Intern Bachelors Embedded Eng",
+        "url": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs/preview/127880/?keyword=127880&mode=location"
       },
       "https://youtu.be/RCi04EDupSw": {
         "context": "uOttaHack 8 Recap Video uOttaHack 8 Recap Video",
