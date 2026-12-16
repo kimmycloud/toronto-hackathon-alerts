@@ -49,6 +49,11 @@
         "context": "MacHacks 2026 Projects MacHacks 2026 Projects",
         "label": "MacHacks 2026 Projects",
         "url": "https://machacks.devpost.com/project-gallery"
+      },
+      "https://www.mcmasterai.ca/": {
+        "context": "",
+        "label": "@macaisociety Website @macaisociety Website",
+        "url": "https://www.mcmasterai.ca/"
       }
     }
   },
@@ -60,8 +65,8 @@
         "url": "https://drive.google.com/drive/folders/1c1kHTc1qyfbFGmWidSzdupWeE8uW_YOu?usp=sharing"
       },
       "https://mec.super.site/": {
-        "context": "Website Website",
-        "label": "Website",
+        "context": "",
+        "label": "@macengcomp Website @macengcomp Website",
         "url": "https://mec.super.site/"
       },
       "https://mec.super.site/faq": {
