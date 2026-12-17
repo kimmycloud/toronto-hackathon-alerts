@@ -49,6 +49,11 @@
         "context": "MacHacks 2026 Projects MacHacks 2026 Projects",
         "label": "MacHacks 2026 Projects",
         "url": "https://machacks.devpost.com/project-gallery"
+      },
+      "https://www.mcmasterai.ca/": {
+        "context": "",
+        "label": "@macaisociety Website @macaisociety Website",
+        "url": "https://www.mcmasterai.ca/"
       }
     }
   },
