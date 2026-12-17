@@ -164,7 +164,7 @@
     ]
   },
   "markham_gdg_chapter": {
-    "fingerprint": "452f6e53932a16baf5729123dcfefe4d25c1e9f12ba8959b18080d8bdcb486bd",
+    "fingerprint": "9ee3881bed44a865d4b066ad146d68153825cb9f3647f457fc01735f622a701a",
     "seen_event_ids": [
       "text:markham_gdg_chapter:build & connect: gdg markham hackathon + social 2026:",
       "text:markham_gdg_chapter:gdg markham october hackathon 2026:",
@@ -173,7 +173,7 @@
       "url:https://gdg.community.dev/events/details/google-gdg-markham-presents-gdg-markham-october-hackathon-2026"
     ],
     "signals": [
-      "LINK|2026年10月24日 Free registration Build & Connect: GDG Markham Hackathon + Social 2026 GDG Markham|https://gdg.community.dev/events/details/google-gdg-markham-presents-build-amp-connect-gdg-markham-hackathon-social-2026/",
+      "LINK|2026년 10월 24일 Free registration Build & Connect: GDG Markham Hackathon + Social 2026 GDG Markham|https://gdg.community.dev/events/details/google-gdg-markham-presents-build-amp-connect-gdg-markham-hackathon-social-2026/",
       "LINK|Build & Connect: GDG Markham Hackathon + Social 2026|https://gdg.community.dev/events/details/google-gdg-markham-presents-build-amp-connect-gdg-markham-hackathon-social-2026/",
       "TEXT|Build & Connect: GDG Markham Hackathon + Social 2026"
     ],
@@ -517,14 +517,14 @@
     ]
   },
   "u_of_t_gdg_u_of_t_st_george": {
-    "fingerprint": "c0b6096a82e7837ecfbb3c149f217daaea1f9fd2448e03be2f378e262d940608",
+    "fingerprint": "6ed8c5787f00fb2e20a0bdcbbd620226e20a79d7ecf0d9e0475d8c9b9e197b75",
     "seen_event_ids": [
       "url:https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
       "url:https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton"
     ],
     "signals": [
-      "LINK|16 sept 2026 Free registration How to Win a Hackathon: Ideas, Teams & Speaker Night x Shipaton GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton/",
-      "LINK|28 mar 2026 Free registration Build with AI: Women in Tech Conference: An ACM Celebration 2026 GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
+      "LINK|16 sept. 2026 Free registration How to Win a Hackathon: Ideas, Teams & Speaker Night x Shipaton GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton/",
+      "LINK|28 mars 2026 Free registration Build with AI: Women in Tech Conference: An ACM Celebration 2026 GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
       "LINK|Build with AI: Women in Tech Conference: An ACM Celebration 2026|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
       "LINK|How to Win a Hackathon: Ideas, Teams & Speaker Night x Shipaton|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton/",
       "TEXT|Build with AI: Women in Tech Conference: An ACM Celebration 2026",
@@ -1323,6 +1323,7 @@
       "TEXT|You may work alone or in a team, team up is recommended. We are also hosting a Game Jam Announcement event on October 5th at 4:30 - 8:30, FC 152 (Founders Assembly Hall) . Please come and meet your other Game dev fellas."
     ],
     "urls": [
+      "https://gdyu.itch.io/",
       "https://itch.io/jam/yudum"
     ]
   },
