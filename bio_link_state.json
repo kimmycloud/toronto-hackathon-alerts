@@ -108,10 +108,20 @@
         "label": "GitHub For Open Source | 1Password",
         "url": "https://github.com/1Password/for-open-source"
       },
+      "https://github.com/BYTE-TMU": {
+        "context": "",
+        "label": "TMU BYTE GitHub TMU BYTE GitHub",
+        "url": "https://github.com/BYTE-TMU"
+      },
       "https://luma.com/user/tmu_byte": {
         "context": "Luma Luma",
         "label": "Luma",
         "url": "https://luma.com/user/tmu_byte"
+      },
+      "https://tmubyte.com/": {
+        "context": "",
+        "label": "TMU BYTE Website TMU BYTE Website",
+        "url": "https://tmubyte.com/"
       },
       "https://yapp-mu.com/": {
         "context": "Yapp: Join today! Yapp: Join today!",
