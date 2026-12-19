@@ -164,7 +164,7 @@
     ]
   },
   "markham_gdg_chapter": {
-    "fingerprint": "fe25da2edb85fc1b488d730f70f842da86a0e8b450e7247933604ec4c2d43dd1",
+    "fingerprint": "9ee3881bed44a865d4b066ad146d68153825cb9f3647f457fc01735f622a701a",
     "seen_event_ids": [
       "text:markham_gdg_chapter:build & connect: gdg markham hackathon + social 2026:",
       "text:markham_gdg_chapter:gdg markham october hackathon 2026:",
@@ -173,7 +173,7 @@
       "url:https://gdg.community.dev/events/details/google-gdg-markham-presents-gdg-markham-october-hackathon-2026"
     ],
     "signals": [
-      "LINK|24 oct 2026 Free registration Build & Connect: GDG Markham Hackathon + Social 2026 GDG Markham|https://gdg.community.dev/events/details/google-gdg-markham-presents-build-amp-connect-gdg-markham-hackathon-social-2026/",
+      "LINK|2026년 10월 24일 Free registration Build & Connect: GDG Markham Hackathon + Social 2026 GDG Markham|https://gdg.community.dev/events/details/google-gdg-markham-presents-build-amp-connect-gdg-markham-hackathon-social-2026/",
       "LINK|Build & Connect: GDG Markham Hackathon + Social 2026|https://gdg.community.dev/events/details/google-gdg-markham-presents-build-amp-connect-gdg-markham-hackathon-social-2026/",
       "TEXT|Build & Connect: GDG Markham Hackathon + Social 2026"
     ],
@@ -325,15 +325,19 @@
     ]
   },
   "tmu_build_your_technical_experience_byte": {
-    "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "d8005f8f2ae66501935c488e697e3e1dff6723e64afa055eea8be679f6ced700",
     "seen_event_ids": [
       "url:https://docs.google.com/forms/d/e/1FAIpQLSdel7datahchsGy7Jj5PnArISCvzu0pKVwlf0rFfZ_vifbojA/viewform",
       "url:https://docs.google.com/forms/d/e/1FAIpQLSeqfq-ryBEoIAwVn9No84ZtOeNGi2ns935FGNLMlNKV3guRzA/viewform",
       "url:https://forms.gle/rd4XuDbJJ2fsrU3n7"
     ],
-    "signals": [],
+    "signals": [
+      "LINK|BYTE Fall 2026 Application Form|https://forms.gle/rd4XuDbJJ2fsrU3n7",
+      "LINK|Nous Demo Event Registration|https://docs.google.com/forms/d/e/1FAIpQLSdel7datahchsGy7Jj5PnArISCvzu0pKVwlf0rFfZ_vifbojA/viewform"
+    ],
     "urls": [
-      "https://luma.com/user/tmu_byte"
+      "https://luma.com/user/tmu_byte",
+      "https://linktr.ee/BYTETMU"
     ]
   },
   "tmu_computer_science_course_union_cscu": {
@@ -345,12 +349,15 @@
     ]
   },
   "tmu_data_science_association_mdsa": {
-    "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "9d667b17b200ef2aa5b3e0a5e54e51afbd04ba3a9fafb4799a4bba59739d0a7f",
     "seen_event_ids": [
       "url:https://docs.google.com/forms/d/e/1FAIpQLSd3MDgO162ZutaAFS2ToN6fCToG0IiZQfVdFnZmV_nuWWGRYg/viewform?usp=header",
+      "url:https://docs.google.com/forms/d/e/1FAIpQLSd_95zhPnwlVRCg1hvWXrHU1bT0hTE4nPhNuzq_2GnDLbaP-A/viewform?usp=header",
       "url:https://forms.gle/pi9vodT6zPgguqNdA"
     ],
-    "signals": [],
+    "signals": [
+      "LINK|DataDash 2027 – Delegate Application|https://docs.google.com/forms/d/e/1FAIpQLSd_95zhPnwlVRCg1hvWXrHU1bT0hTE4nPhNuzq_2GnDLbaP-A/viewform?usp=header"
+    ],
     "urls": [
       "https://linktr.ee/mdsa_tmu"
     ]
