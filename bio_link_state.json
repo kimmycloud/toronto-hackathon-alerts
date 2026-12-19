@@ -132,6 +132,11 @@
   },
   "tmu_data_science_association_mdsa": {
     "links": {
+      "https://docs.google.com/forms/d/e/1FAIpQLSd_95zhPnwlVRCg1hvWXrHU1bT0hTE4nPhNuzq_2GnDLbaP-A/viewform": {
+        "context": "",
+        "label": "DataDash 2027 – Delegate Application",
+        "url": "https://docs.google.com/forms/d/e/1FAIpQLSd_95zhPnwlVRCg1hvWXrHU1bT0hTE4nPhNuzq_2GnDLbaP-A/viewform"
+      },
       "https://mdsa.ca/": {
         "context": "MDSA's Website MDSA's Website",
         "label": "MDSA's Website",
@@ -141,11 +146,6 @@
         "context": "FREE Data Science Resources FREE Data Science Resources",
         "label": "FREE Data Science Resources",
         "url": "https://mdsa.ca/resources"
-      },
-      "https://www.tickettailor.com/events/metropolitandatascienceassociation/2486583": {
-        "context": "",
-        "label": "DataByte Tickets",
-        "url": "https://www.tickettailor.com/events/metropolitandatascienceassociation/2486583"
       }
     }
   },
