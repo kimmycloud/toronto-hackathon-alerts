@@ -79,7 +79,7 @@
   "tmu_build_your_technical_experience_byte": {
     "links": {
       "https://1password.com/developers/students": {
-        "context": "GitHub Student Developer Pack | 1Password GitHub Student Developer Pack | 1Password Get 1Password for free with the GitHub Student Developer Pack. Sign up today to securely manage passwords, streamline your workflow, and enjoy hassle-free online security.",
+        "context": "GitHub Student Developer Pack | 1Password GitHub Student Developer Pack | 1Password",
         "label": "GitHub Student Developer Pack | 1Password",
         "url": "https://1password.com/developers/students"
       },
@@ -104,7 +104,7 @@
         "url": "https://forms.gle/rd4XuDbJJ2fsrU3n7"
       },
       "https://github.com/1Password/for-open-source": {
-        "context": "GitHub For Open Source | 1Password GitHub For Open Source | 1Password Get a 1Password team account for free to support your open source initiatives! - 1Password/for-open-source",
+        "context": "GitHub For Open Source | 1Password GitHub For Open Source | 1Password",
         "label": "GitHub For Open Source | 1Password",
         "url": "https://github.com/1Password/for-open-source"
       },
