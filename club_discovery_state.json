@@ -16,7 +16,7 @@
     ]
   },
   "carleton_carleton_ai_society": {
-    "fingerprint": "6f24e2080ba131c6ec20346ea2fd9fe9075bd5904ea43c2791b79c69c2c3601f",
+    "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
     "seen_event_ids": [
       "text:carleton_carleton_ai_society:a hackathon in ottawa: our machine learning workshop at hack the hill iii.:",
       "text:carleton_carleton_ai_society:carleton's cognitive science hackathon: partnering on mindhack 2027.:",
@@ -25,14 +25,7 @@
       "url:https://hackthehill.com/",
       "url:https://mindhack-2026.devpost.com/"
     ],
-    "signals": [
-      "LINK|Hack the Hill A hackathon in Ottawa: our machine learning workshop at Hack the Hill III. (opens in a new tab)|https://hackthehill.com",
-      "LINK|MindHack Carleton's cognitive science hackathon: partnering on MindHack 2027. (opens in a new tab)|https://mindhack-2026.devpost.com",
-      "LINK|cuHacking Carleton's hackathon: co-hosted workshops, and a cuHacking 6 partner club. (opens in a new tab)|https://cuhacking.ca",
-      "TEXT|A hackathon in Ottawa: our machine learning workshop at Hack the Hill III.",
-      "TEXT|Carleton's cognitive science hackathon: partnering on MindHack 2027.",
-      "TEXT|Carleton's hackathon: co-hosted workshops, and a cuHacking 6 partner club."
-    ],
+    "signals": [],
     "urls": [
       "https://carletonai.com/"
     ]
@@ -520,14 +513,14 @@
     ]
   },
   "u_of_t_gdg_u_of_t_st_george": {
-    "fingerprint": "006a031118d6b2370323702c372bb2a4634fd76de5ec239816383125f97ef2c3",
+    "fingerprint": "c0b6096a82e7837ecfbb3c149f217daaea1f9fd2448e03be2f378e262d940608",
     "seen_event_ids": [
       "url:https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
       "url:https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton"
     ],
     "signals": [
-      "LINK|16 de set. de 2026 Free registration How to Win a Hackathon: Ideas, Teams & Speaker Night x Shipaton GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton/",
-      "LINK|28 de mar. de 2026 Free registration Build with AI: Women in Tech Conference: An ACM Celebration 2026 GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
+      "LINK|16 sept 2026 Free registration How to Win a Hackathon: Ideas, Teams & Speaker Night x Shipaton GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton/",
+      "LINK|28 mar 2026 Free registration Build with AI: Women in Tech Conference: An ACM Celebration 2026 GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
       "LINK|Build with AI: Women in Tech Conference: An ACM Celebration 2026|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
       "LINK|How to Win a Hackathon: Ideas, Teams & Speaker Night x Shipaton|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton/",
       "TEXT|Build with AI: Women in Tech Conference: An ACM Celebration 2026",
