@@ -318,15 +318,19 @@
     ]
   },
   "tmu_build_your_technical_experience_byte": {
-    "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "d8005f8f2ae66501935c488e697e3e1dff6723e64afa055eea8be679f6ced700",
     "seen_event_ids": [
       "url:https://docs.google.com/forms/d/e/1FAIpQLSdel7datahchsGy7Jj5PnArISCvzu0pKVwlf0rFfZ_vifbojA/viewform",
       "url:https://docs.google.com/forms/d/e/1FAIpQLSeqfq-ryBEoIAwVn9No84ZtOeNGi2ns935FGNLMlNKV3guRzA/viewform",
       "url:https://forms.gle/rd4XuDbJJ2fsrU3n7"
     ],
-    "signals": [],
+    "signals": [
+      "LINK|BYTE Fall 2026 Application Form|https://forms.gle/rd4XuDbJJ2fsrU3n7",
+      "LINK|Nous Demo Event Registration|https://docs.google.com/forms/d/e/1FAIpQLSdel7datahchsGy7Jj5PnArISCvzu0pKVwlf0rFfZ_vifbojA/viewform"
+    ],
     "urls": [
-      "https://luma.com/user/tmu_byte"
+      "https://luma.com/user/tmu_byte",
+      "https://linktr.ee/BYTETMU"
     ]
   },
   "tmu_computer_science_course_union_cscu": {
@@ -509,14 +513,14 @@
     ]
   },
   "u_of_t_gdg_u_of_t_st_george": {
-    "fingerprint": "d8f1093a701815b5ea9e4fb914cb2299b0f39ef6d1cb44437be5a202c3a57470",
+    "fingerprint": "c0b6096a82e7837ecfbb3c149f217daaea1f9fd2448e03be2f378e262d940608",
     "seen_event_ids": [
       "url:https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
       "url:https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton"
     ],
     "signals": [
-      "LINK|2026年3月28日 Free registration Build with AI: Women in Tech Conference: An ACM Celebration 2026 GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
-      "LINK|2026年9月16日 Free registration How to Win a Hackathon: Ideas, Teams & Speaker Night x Shipaton GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton/",
+      "LINK|16 sept 2026 Free registration How to Win a Hackathon: Ideas, Teams & Speaker Night x Shipaton GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton/",
+      "LINK|28 mar 2026 Free registration Build with AI: Women in Tech Conference: An ACM Celebration 2026 GDG on Campus University of Toronto, St. George Campus - Toronto, Canada|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
       "LINK|Build with AI: Women in Tech Conference: An ACM Celebration 2026|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-mississauga-canada-presents-build-with-ai-women-in-tech-conference-an-acm-celebration-2026/cohost-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada",
       "LINK|How to Win a Hackathon: Ideas, Teams & Speaker Night x Shipaton|https://gdg.community.dev/events/details/google-gdg-on-campus-university-of-toronto-st-george-campus-toronto-canada-presents-how-to-win-a-hackathon-ideas-teams-amp-speaker-night-x-shipaton/",
       "TEXT|Build with AI: Women in Tech Conference: An ACM Celebration 2026",
@@ -594,7 +598,7 @@
     ]
   },
   "u_of_t_ieee_u_of_t_makeuoft_newhacks": {
-    "fingerprint": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "fingerprint": "b2fc6258b4fb4b851b1dcbd7a1c5d5d116b119afe1b8bb4af084af3a908acc1c",
     "seen_event_ids": [
       "text:u_of_t_ieee_u_of_t_makeuoft_newhacks:2026 hackathon stats:",
       "text:u_of_t_ieee_u_of_t_makeuoft_newhacks:a hackathon where code meets hardware.:",
@@ -611,8 +615,16 @@
       "text:u_of_t_ieee_u_of_t_makeuoft_newhacks:yes! once you are accepted, each team will be able to select and sign out a wide range of hardware on our hardware signout site hardware.makeuoft.ca . the site opens for ordering on the first day of the hackathon, you must be in a team of 3 to 4 to order from our inventory.:",
       "url:https://github.com/ieeeuoft/hackathon-template"
     ],
-    "signals": [],
+    "signals": [
+      "LINK|Open source|https://github.com/ieeeuoft/hackathon-template/",
+      "TEXT|A hackathon where code meets hardware.",
+      "TEXT|Canada’s largest makeathon",
+      "TEXT|Our in-person makeathon welcomes everyone from beginners to experts. You can borrow hardware, and mentors will be on hand all weekend to help you wire your first circuit or troubleshoot a tricky design.",
+      "TEXT|Take a hackathon and add hardware. In one weekend, you and your team will wire up circuits, write code and demo a working prototype.",
+      "TEXT|What’s a makeathon?"
+    ],
     "urls": [
+      "https://makeuoft.ca/",
       "https://ieee.utoronto.ca/"
     ]
   },
